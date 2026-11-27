@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://morozebossa.adv.br/sitemap.xml
